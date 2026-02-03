@@ -31,7 +31,7 @@ function App() {
 
   return (
     <div style={{ padding: 40 }}>
-      <h2>RAG Chatbot (Local)</h2>
+      <h2>RAG Chatbot (Azure)</h2>
 
       <input
         value={question}
